@@ -1,0 +1,263 @@
+{
+  "Meta": {
+    "localeName": "English",
+    "htmlLang": "en"
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "connect": "Connect",
+    "join": "Join Us",
+    "contact": "Contact",
+    "joinBtn": "Become a Member"
+  },
+  "Hero": {
+    "eyebrow": "Hong Kong Migrant Association for Righteous Inclusion and Social Equality",
+    "title": "In Hong Kong, a community where every newcomer belongs.",
+    "subtitle": "HKMARISE is a registered society under Hong Kong's Societies Ordinance (Cap. 151), serving youth students, migrant workers, new immigrants and foreign domestic helpers — fostering inclusion and local integration.",
+    "ctaPrimary": "Become a Member (HK$120/yr)",
+    "ctaSecondary": "Explore our services",
+    "stat1Value": "2026",
+    "stat1Label": "Founded",
+    "stat2Value": "3",
+    "stat2Label": "Mission Pillars",
+    "stat3Value": "9",
+    "stat3Label": "Working Groups"
+  },
+  "Mission": {
+    "eyebrow": "Our Mission",
+    "title": "Three directions, one vision",
+    "subtitle": "Drawn from Article 4 of our charter — the starting point of everything we do.",
+    "items": [
+      {
+        "title": "Inclusion & Local Integration",
+        "desc": "We organize free cultural exchange, community participation and public education activities, encouraging newcomers of every ethnicity and background to actively take part in local community life and foster a culture of inclusion."
+      },
+      {
+        "title": "Support & Empowerment",
+        "desc": "We provide free life-adaptation counselling, resource referrals and practical information for marginalized newcomers; and run reasonably-priced skill-sharing (languages, AI, media operations) to boost their competitiveness in the labour market."
+      },
+      {
+        "title": "Community Education & Awareness",
+        "desc": "Through seminars, lectures and public education programmes, we promote understanding of labour rights, social resources and the wellbeing of marginalized communities, building a more caring and harmonious society."
+      }
+    ]
+  },
+  "Services": {
+    "eyebrow": "Services & Projects",
+    "title": "What we do, for everyone in this city",
+    "subtitle": "From life adaptation to labour rights, from skills training to community education — HKMARISE walks with you.",
+    "learnMore": "Learn more",
+    "items": [
+      {
+        "id": "newcomer",
+        "title": "Newcomer Support",
+        "desc": "Free life-adaptation counselling, social resource referrals and practical information to help newcomers settle in Hong Kong.",
+        "icon": "Home"
+      },
+      {
+        "id": "migrant",
+        "title": "Migrant & Foreign Worker Services",
+        "desc": "The 'Self-Protection Guide for Workers Coming to HK', anti-fraud alerts, recruitment-trap awareness and labour-rights advice.",
+        "icon": "HardHat"
+      },
+      {
+        "id": "reading",
+        "title": "Student Reading Club",
+        "desc": "Reading clubs, study groups and think-tank content for students — building a knowledge community and a sense of agency.",
+        "icon": "BookOpen"
+      },
+      {
+        "id": "training",
+        "title": "Skills Training",
+        "desc": "Cantonese, English, AI applications and media operations — skill-sharing to empower marginalized groups in the labour market.",
+        "icon": "GraduationCap"
+      },
+      {
+        "id": "education",
+        "title": "Community Education",
+        "desc": "Seminars, lectures and public-education projects to raise awareness of labour rights and community wellbeing.",
+        "icon": "Megaphone"
+      },
+      {
+        "id": "domestic",
+        "title": "Foreign Domestic Helper Support",
+        "desc": "Language classes, community gatherings and rights support for Indonesian, Filipino and other domestic helpers.",
+        "icon": "HeartHandshake"
+      }
+    ]
+  },
+  "Connect": {
+    "eyebrow": "Social Channels",
+    "title": "Find us wherever you are",
+    "subtitle": "Operating across mainland and Hong Kong platforms — follow HKMARISE near you.",
+    "regionMainland": "Mainland Platforms",
+    "regionHK": "Hong Kong & Overseas",
+    "comingSoon": "Coming soon",
+    "visitBtn": "Follow",
+    "platforms": {
+      "xhs": "Xiaohongshu (RED)",
+      "douyin": "Douyin",
+      "wechat-oa": "WeChat Official Account",
+      "wechat-channels": "WeChat Channels",
+      "bilibili": "Bilibili",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "reading-club": "Student Reading Club",
+      "think-tank": "Jingwei Think Tank"
+    }
+  },
+  "News": {
+    "eyebrow": "Latest",
+    "title": "What we're working on",
+    "subtitle": "Every week, HKMARISE moves forward in the community.",
+    "readMore": "Read more",
+    "items": [
+      {
+        "tag": "Migrant Services",
+        "title": "'Self-Protection Guide for Workers Coming to HK' released",
+        "desc": "Combining field research and real cases, an end-to-end guide covering job-seeking, contracts and rights protection.",
+        "date": "2026-06"
+      },
+      {
+        "tag": "Community",
+        "title": "Grassroots field study in Sham Shui Po",
+        "desc": "Walking into the community to understand the real lives and needs of grassroots migrant workers.",
+        "date": "2026-06"
+      },
+      {
+        "tag": "Training",
+        "title": "Cantonese, English & AI courses ongoing",
+        "desc": "Free or low-fee language and skills training to boost employability for newcomers and migrant workers.",
+        "date": "2026-05"
+      },
+      {
+        "tag": "Reading Club",
+        "title": "HK campus research launched",
+        "desc": "Surveys at HKUST, HKBU and more begin, to better support the student community.",
+        "date": "2026-05"
+      }
+    ]
+  },
+  "CTA": {
+    "title": "Want to be part of the change?",
+    "subtitle": "Become a member or volunteer with HKMARISE. A more inclusive Hong Kong needs you.",
+    "primaryBtn": "Join now",
+    "secondaryBtn": "Contact us"
+  },
+  "About": {
+    "eyebrow": "About Us",
+    "title": "Building a place of belonging for every newcomer",
+    "lead": "HKMARISE (Hong Kong Migrant Association for Righteous Inclusion and Social Equality) is a community-based society in Hong Kong, founded by a group of young people who care about the situation of newcomers. We believe everyone who comes to this city — whether a student, a migrant worker, or someone who travelled far from home — deserves to be seen, supported and respected.",
+    "storyTitle": "Where we come from",
+    "story": "HKMARISE began with real encounters in the community: a newly arrived migrant worker met on the streets of Sham Shui Po, a lost international student on campus, a foreign domestic helper with only one day off, in a park. We saw many people quietly contributing to this city, yet with no one to speak up or shelter them. So we came together and registered as a society under Hong Kong's Societies Ordinance, hoping to be that place.",
+    "approachTitle": "What we believe",
+    "approach": [
+      {
+        "title": "Walking alongside",
+        "desc": "We go into communities, dormitories, and every situation that needs understanding — knowing people through real contact, not cold data."
+      },
+      {
+        "title": "Empowerment, not charity",
+        "desc": "We don't just give aid; through skills training, information sharing and community networks, we help everyone grow their own strength."
+      },
+      {
+        "title": "Building inclusion together",
+        "desc": "We believe integration goes both ways — newcomers belong to Hong Kong, and Hong Kong grows richer through diversity. We build bridges of understanding."
+      }
+    ],
+    "valuesTitle": "Our Mission",
+    "valuesSubtitle": "— from Article 4 of our charter",
+    "registrationTitle": "Registration",
+    "registrationItems": {
+      "law": "Registration basis",
+      "lawValue": "Registered society under Hong Kong Societies Ordinance (Cap. 151)",
+      "address": "Registered address",
+      "addressValue": "216M, Tak Tat Building, 214-216 Yee Kuk Street, Sham Shui Po, Kowloon, Hong Kong",
+      "founded": "Founded",
+      "foundedValue": "2026",
+      "nature": "Nature",
+      "natureValue": "Independent non-profit civil society"
+    }
+  },
+  "ServicesPage": {
+    "eyebrow": "Services & Projects",
+    "title": "Practical support for every newcomer",
+    "subtitle": "From life adaptation to labour rights, from skills training to community education — HKMARISE covers the diverse needs of newcomers and marginalized groups.",
+    "resourceCta": "Download the Worker's Guide",
+    "sections": {
+      "newcomer": {
+        "title": "Newcomer Support",
+        "desc": "We provide free life-adaptation counselling for newcomers (including students and new immigrants). We help you navigate local public services, healthcare, education and transport, and refer you to suitable social-service organisations when needed. Through community activities and peer networks, we help you settle and integrate into Hong Kong life."
+      },
+      "migrant": {
+        "title": "Migrant & Foreign Worker Services",
+        "desc": "Our flagship 'Self-Protection Guide for Workers Coming to HK' combines field research and real cases, offering end-to-end guidance from job-seeking and contracts to entry and labour-rights protection, with legal-aid contacts, recruitment-trap warnings and evidence-preservation tips. We also build trust and support networks with migrant workers through online communities and in-person outreach."
+      },
+      "reading": {
+        "title": "Student Reading Club",
+        "desc": "We run reading clubs, study groups and think-tank-style content for students. Topics range from social-issue commentary to city industry analysis and campus research — building a knowledge community, critical thinking and a sense of agency."
+      },
+      "training": {
+        "title": "Skills Training",
+        "desc": "We offer Cantonese, English, basic AI applications, media operations and foundational trades courses. Some charge a reasonable fee to support operations, with waivers available for those in financial difficulty. Our goal is to boost competitiveness and self-development for marginalized groups."
+      },
+      "education": {
+        "title": "Community Education & Awareness",
+        "desc": "Through seminars, lectures and public-education programmes, we promote understanding of labour rights, social resources and the wellbeing of marginalized communities, contributing to a more caring and harmonious society."
+      },
+      "domestic": {
+        "title": "Foreign Domestic Helper Support",
+        "desc": "We provide language classes (Cantonese, Mandarin), community gatherings, festive activities (e.g. Dragon Boat sachets, rice dumplings) and rights support for Indonesian, Filipino and other foreign domestic helpers — so every helper contributing to Hong Kong feels respected."
+      }
+    }
+  },
+  "Join": {
+    "eyebrow": "Join Us",
+    "title": "Be part of the change",
+    "subtitle": "Wherever you are, however much you can give, there's a place for you here. Every HKMARISE service begins with someone willing to walk alongside — maybe you.",
+    "volunteerTitle": "Become a Volunteer",
+    "volunteerLead": "Give your time and talent to walk alongside a newcomer.",
+    "volunteerDesc": "We need all kinds of partners: translation, design, legal advice, writing and editing, community visits, event planning, tech development… even a few hours a week becomes real, tangible support. Fill in the form and we'll be in touch soon.",
+    "memberTitle": "Become a Member",
+    "memberLead": "Share our values and want to stay involved long-term? Join us.",
+    "memberDesc": "Anyone aged 18+, lawfully residing in Hong Kong and endorsing our mission may apply to become a member and take part in the General Assembly. The fee is symbolic, with waivers available for those in financial difficulty — we care about your intent, not the amount.",
+    "memberFeeNote": "Symbolic annual fee · Waivers available for hardship",
+    "partnerTitle": "Organisational Partnership",
+    "partnerLead": "Companies, schools and non-profits are welcome to walk with us.",
+    "partnerDesc": "Whether it's co-organising events, resource referrals, venue support or joint advocacy, we'd love to explore partnership. Together, we go further.",
+    "formNote": "Forms are hosted on Feishu / Tencent Survey; we'll reply within a few working days.",
+    "formPlaceholder": "The form is coming soon — for now, please reach out via the Contact page."
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Get in touch with us",
+    "subtitle": "Questions, requests for help, partnerships or feedback — we'd love to hear from you.",
+    "infoTitle": "Contact Info",
+    "addressLabel": "Registered address",
+    "emailLabel": "Email",
+    "socialLabel": "Social media",
+    "formTitle": "Online enquiry",
+    "formNote": "Submit your enquiry through the form below and we'll reply as soon as possible.",
+    "formPlaceholder": "The form is coming soon — for now, please email contact@hkmarise.org."
+  },
+  "Footer": {
+    "tagline": "Serving newcomers, fostering inclusion.",
+    "navTitle": "Quick links",
+    "contactTitle": "Contact",
+    "socialTitle": "Follow us",
+    "legalTitle": "Registration",
+    "compliance": "This society strictly complies with the Basic Law of the Hong Kong SAR, the Law of the PRC on Safeguarding National Security in the Hong Kong SAR, and all applicable laws of the Hong Kong SAR.",
+    "copyright": "© {year} Hong Kong Migrant Association for Righteous Inclusion and Social Equality (HKMARISE). All rights reserved."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "desc": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to home"
+  },
+  "LanguageSwitcher": {
+    "label": "Language",
+    "aria": "Switch language"
+  }
+}

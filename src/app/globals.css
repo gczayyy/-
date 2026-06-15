@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-cream text-ink font-sans;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-bold tracking-tight text-brand-deep;
+  }
+
+  /* Focus styles for accessibility */
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline-none ring-2 ring-amber-warm ring-offset-2 ring-offset-cream rounded;
+  }
+}
+
+@layer components {
+  .container-content {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-200 disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-clay-red text-white shadow-soft hover:bg-clay-500 hover:shadow-lg hover:-translate-y-0.5;
+  }
+
+  .btn-secondary {
+    @apply btn border-2 border-brand-deep text-brand-deep bg-transparent hover:bg-brand-deep hover:text-white;
+  }
+
+  .btn-light {
+    @apply btn bg-white/15 text-white backdrop-blur-sm border border-white/30 hover:bg-white/25;
+  }
+
+  .section {
+    @apply py-20 sm:py-24;
+  }
+
+  .eyebrow {
+    @apply inline-block text-xs font-semibold uppercase tracking-[0.2em] text-amber-warm;
+  }
+
+  .card {
+    @apply rounded-2xl bg-white p-7 shadow-card border border-black/[0.04] transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply hover:shadow-soft hover:-translate-y-1;
+  }
+}
