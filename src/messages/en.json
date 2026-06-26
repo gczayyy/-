@@ -8,6 +8,7 @@
     "about": "About",
     "services": "Services",
     "connect": "Connect",
+    "news": "News",
     "join": "Join Us",
     "contact": "Contact",
     "joinBtn": "Become a Member"
@@ -113,6 +114,7 @@
     "title": "What we're working on",
     "subtitle": "Every week, HKMARISE moves forward in the community.",
     "readMore": "Read more",
+    "viewAll": "View all news",
     "items": [
       {
         "tag": "Migrant Services",

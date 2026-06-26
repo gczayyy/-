@@ -62,4 +62,70 @@
   .card-hover {
     @apply hover:shadow-soft hover:-translate-y-1;
   }
+
+  /* Article content styles */
+  .prose-custom h1 {
+    @apply text-2xl font-bold text-brand-deep mt-10 mb-4 first:mt-0;
+  }
+
+  .prose-custom h2 {
+    @apply text-xl font-bold text-brand-deep mt-8 mb-3 pb-2 border-b border-brand-100;
+  }
+
+  .prose-custom h3 {
+    @apply text-lg font-semibold text-brand-700 mt-6 mb-2;
+  }
+
+  .prose-custom p {
+    @apply text-ink/80 leading-relaxed mb-4 text-base;
+  }
+
+  .prose-custom ul,
+  .prose-custom ol {
+    @apply mb-4 pl-6 space-y-1.5;
+  }
+
+  .prose-custom ul {
+    @apply list-disc;
+  }
+
+  .prose-custom ol {
+    @apply list-decimal;
+  }
+
+  .prose-custom li {
+    @apply text-ink/80 leading-relaxed;
+  }
+
+  .prose-custom strong {
+    @apply font-semibold text-ink;
+  }
+
+  .prose-custom a {
+    @apply text-brand-500 underline underline-offset-2 hover:text-brand-600;
+  }
+
+  .prose-custom blockquote {
+    @apply border-l-4 border-amber-warm bg-amber-50/50 pl-5 py-3 my-5 italic text-ink/70 rounded-r-lg;
+  }
+
+  .prose-custom code {
+    @apply bg-brand-50 text-brand-700 px-1.5 py-0.5 rounded text-sm font-mono;
+  }
+
+  .prose-custom pre {
+    @apply bg-brand-800 text-cream p-5 rounded-xl overflow-x-auto mb-4 text-sm;
+  }
+
+  .prose-custom pre code {
+    @apply bg-transparent text-cream p-0;
+  }
+
+  .prose-custom hr {
+    @apply border-brand-100 my-8;
+  }
+
+  .prose-custom img {
+    @apply rounded-xl max-w-full my-6;
+  }
 }

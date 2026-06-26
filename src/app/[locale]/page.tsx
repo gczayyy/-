@@ -34,7 +34,7 @@ export default async function HomePage({
       <Mission />
       <Services />
       <ConnectPreview />
-      <News />
+      <News locale={locale} />
       <CTA />
     </>
   );

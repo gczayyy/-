@@ -17,6 +17,7 @@ export function Footer() {
     { href: `/${locale}/about`, label: tNav('about') },
     { href: `/${locale}/services`, label: tNav('services') },
     { href: `/${locale}/connect`, label: tNav('connect') },
+    { href: `/${locale}/news`, label: tNav('news') },
     { href: `/${locale}/join`, label: tNav('join') },
     { href: `/${locale}/contact`, label: tNav('contact') },
   ];

@@ -8,6 +8,7 @@
     "about": "关于我们",
     "services": "服务与项目",
     "connect": "社媒矩阵",
+    "news": "新闻中心",
     "join": "加入我们",
     "contact": "联系我们",
     "joinBtn": "成为会员"
@@ -113,6 +114,7 @@
     "title": "我们正在做的事",
     "subtitle": "每一周，HKMARISE 都在社区中前行。",
     "readMore": "查看详情",
+    "viewAll": "查看全部新闻",
     "items": [
       {
         "tag": "外劳服务",
