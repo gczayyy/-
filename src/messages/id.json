@@ -1,0 +1,265 @@
+{
+  "Meta": {
+    "localeName": "Bahasa Indonesia",
+    "htmlLang": "id"
+  },
+  "Nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "services": "Layanan",
+    "connect": "Jaringan",
+    "news": "Berita",
+    "join": "Bergabung",
+    "contact": "Kontak",
+    "joinBtn": "Jadi Anggota"
+  },
+  "Hero": {
+    "eyebrow": "Asosiasi Migran Hong Kong untuk Inklusi yang Adil dan Kesetaraan Sosial",
+    "title": "Di Hong Kong, komunitas di mana setiap pendatang baru diterima.",
+    "subtitle": "HKMARISE adalah perkumpulan terdaftar di bawah Ordinansi Perkumpulan Hong Kong (Cap. 151), melayani pelajar muda, pekerja migran, imigran baru, dan pekerja rumah tangga asing — mendorong inklusi dan integrasi lokal.",
+    "ctaPrimary": "Jadi Anggota (HK$120/tahun)",
+    "ctaSecondary": "Jelajahi layanan kami",
+    "stat1Value": "2026",
+    "stat1Label": "Didirikan",
+    "stat2Value": "3",
+    "stat2Label": "Pilar Misi",
+    "stat3Value": "9",
+    "stat3Label": "Kelompok Kerja"
+  },
+  "Mission": {
+    "eyebrow": "Misi Kami",
+    "title": "Tiga arah, satu visi",
+    "subtitle": "Diambil dari Pasal 4 piagam kami — titik awal dari semua yang kami lakukan.",
+    "items": [
+      {
+        "title": "Inklusi & Integrasi Lokal",
+        "desc": "Kami menyelenggarakan pertukaran budaya gratis, partisipasi komunitas, dan kegiatan pendidikan publik, mendorong pendatang baru dari setiap etnis dan latar belakang untuk secara aktif berpartisipasi dalam kehidupan komunitas lokal dan membangun budaya inklusi."
+      },
+      {
+        "title": "Dukungan & Pemberdayaan",
+        "desc": "Kami menyediakan konseling adaptasi kehidupan gratis, rujukan sumber daya sosial, dan informasi praktis bagi pendatang baru yang terpinggirkan; serta menyelenggarakan pelatihan keterampilan dengan biaya terjangkau (bahasa, AI, operasi media) untuk meningkatkan daya saing mereka di pasar tenaga kerja."
+      },
+      {
+        "title": "Edukasi & Kesadaran Komunitas",
+        "desc": "Melalui seminar, kuliah, dan program pendidikan publik, kami mempromosikan pemahaman tentang hak-hak pekerja, sumber daya sosial, dan kesejahteraan komunitas terpinggirkan, membangun masyarakat yang lebih peduli dan harmonis."
+      }
+    ]
+  },
+  "Services": {
+    "eyebrow": "Layanan & Proyek",
+    "title": "Apa yang kami lakukan, untuk semua orang di kota ini",
+    "subtitle": "Dari adaptasi kehidupan hingga hak-hak pekerja, dari pelatihan keterampilan hingga pendidikan komunitas — HKMARISE berjalan bersama Anda.",
+    "learnMore": "Pelajari lebih lanjut",
+    "items": [
+      {
+        "id": "newcomer",
+        "title": "Dukungan Pendatang Baru",
+        "desc": "Konseling adaptasi kehidupan gratis, rujukan sumber daya sosial, dan informasi praktis untuk membantu pendatang baru menetap di Hong Kong.",
+        "icon": "Home"
+      },
+      {
+        "id": "migrant",
+        "title": "Layanan Pekerja Migran & Asing",
+        "desc": "'Panduan Perlindungan Diri untuk Pekerja yang Datang ke HK', peringatan anti-penipuan, peringatan jebakan rekrutmen, dan saran hak-hak pekerja.",
+        "icon": "HardHat"
+      },
+      {
+        "id": "reading",
+        "title": "Klub Baca Pelajar",
+        "desc": "Klub baca, kelompok belajar, dan konten think-tank untuk pelajar — membangun komunitas pengetahuan dan rasa tanggung jawab.",
+        "icon": "BookOpen"
+      },
+      {
+        "id": "training",
+        "title": "Pelatihan Keterampilan",
+        "desc": "Bahasa Kanton, Inggris, aplikasi AI, dan operasi media — berbagi keterampilan untuk memberdayakan kelompok terpinggirkan di pasar tenaga kerja.",
+        "icon": "GraduationCap"
+      },
+      {
+        "id": "education",
+        "title": "Edukasi Komunitas",
+        "desc": "Seminar, kuliah, dan proyek pendidikan publik untuk meningkatkan kesadaran tentang hak-hak pekerja dan kesejahteraan komunitas.",
+        "icon": "Megaphone"
+      },
+      {
+        "id": "domestic",
+        "title": "Dukungan PRT Asing",
+        "desc": "Kelas bahasa, pertemuan komunitas, dan dukungan hak untuk pekerja rumah tangga asal Indonesia, Filipina, dan lainnya.",
+        "icon": "HeartHandshake"
+      }
+    ]
+  },
+  "Connect": {
+    "eyebrow": "Saluran Sosial",
+    "title": "Temukan kami di mana pun Anda berada",
+    "subtitle": "Beroperasi di platform Tiongkok daratan dan Hong Kong — ikuti HKMARISE di dekat Anda.",
+    "regionMainland": "Platform Daratan",
+    "regionHK": "Hong Kong & Luar Negeri",
+    "comingSoon": "Segera hadir",
+    "visitBtn": "Ikuti",
+    "platforms": {
+      "xhs": "Xiaohongshu (RED)",
+      "douyin": "Douyin",
+      "wechat-oa": "Akun Resmi WeChat",
+      "wechat-channels": "Saluran WeChat",
+      "bilibili": "Bilibili",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "reading-club": "Klub Baca Pelajar",
+      "think-tank": "Think Tank Jingwei"
+    }
+  },
+  "News": {
+    "eyebrow": "Terbaru",
+    "title": "Apa yang sedang kami kerjakan",
+    "subtitle": "Setiap minggu, HKMARISE bergerak maju di komunitas.",
+    "readMore": "Baca selengkapnya",
+    "viewAll": "Lihat semua berita",
+    "items": [
+      {
+        "tag": "Layanan Migran",
+        "title": "'Panduan Perlindungan Diri untuk Pekerja yang Datang ke HK' dirilis",
+        "desc": "Menggabungkan penelitian lapangan dan kasus nyata, panduan lengkap dari pencarian kerja, kontrak, hingga perlindungan hak.",
+        "date": "2026-06"
+      },
+      {
+        "tag": "Komunitas",
+        "title": "Studi lapangan akar rumput di Sham Shui Po",
+        "desc": "Turun ke komunitas untuk memahami kehidupan dan kebutuhan nyata pekerja migran akar rumput.",
+        "date": "2026-06"
+      },
+      {
+        "tag": "Pelatihan",
+        "title": "Kursus Kanton, Inggris & AI sedang berlangsung",
+        "desc": "Pelatihan bahasa dan keterampilan gratis atau murah untuk meningkatkan daya kerja pendatang baru dan pekerja migran.",
+        "date": "2026-05"
+      },
+      {
+        "tag": "Klub Baca",
+        "title": "Penelitian kampus HK diluncurkan",
+        "desc": "Survei di HKUST, HKBU, dan lainnya dimulai, untuk lebih mendukung komunitas pelajar.",
+        "date": "2026-05"
+      }
+    ]
+  },
+  "CTA": {
+    "title": "Ingin menjadi bagian dari perubahan?",
+    "subtitle": "Jadilah anggota atau relawan HKMARISE. Hong Kong yang lebih inklusif membutuhkan Anda.",
+    "primaryBtn": "Bergabung sekarang",
+    "secondaryBtn": "Hubungi kami"
+  },
+  "About": {
+    "eyebrow": "Tentang Kami",
+    "title": "Membangun tempat di mana setiap pendatang baru diterima",
+    "lead": "HKMARISE (Asosiasi Migran Hong Kong untuk Inklusi yang Adil dan Kesetaraan Sosial) adalah perkumpulan berbasis komunitas di Hong Kong, didirikan oleh sekelompok anak muda yang peduli dengan situasi pendatang baru. Kami percaya setiap orang yang datang ke kota ini — baik pelajar, pekerja migran, atau seseorang yang bepergian jauh dari rumah — layak untuk dilihat, didukung, dan dihormati.",
+    "storyTitle": "Asal usul kami",
+    "story": "HKMARISE dimulai dari pertemuan nyata di komunitas: seorang pekerja migran yang baru tiba ditemui di jalanan Sham Shui Po, seorang pelajar internasional yang tersesat di kampus, seorang pekerja rumah tangga asing dengan hanya satu hari libur, di taman. Kami melihat banyak orang diam-diam berkontribusi pada kota ini, namun tidak ada yang berbicara atau melindungi mereka. Maka kami berkumpul dan mendaftar sebagai perkumpulan di bawah Ordinansi Perkumpulan Hong Kong, berharap menjadi tempat itu.",
+    "approachTitle": "Apa yang kami yakini",
+    "approach": [
+      {
+        "title": "Berjalan bersama",
+        "desc": "Kami turun ke komunitas, asrama, dan setiap situasi yang perlu dipahami — mengenal orang melalui kontak nyata, bukan data dingin."
+      },
+      {
+        "title": "Pemberdayaan, bukan amal",
+        "desc": "Kami tidak hanya memberi bantuan; melalui pelatihan keterampilan, berbagi informasi, dan jaringan komunitas, kami membantu setiap orang menumbuhkan kekuatan mereka sendiri."
+      },
+      {
+        "title": "Membangun inklusi bersama",
+        "desc": "Kami percaya integrasi berjalan dua arah — pendatang baru diterima di Hong Kong, dan Hong Kong tumbuh lebih kaya melalui keberagaman. Kami membangun jembatan pemahaman."
+      }
+    ],
+    "valuesTitle": "Misi Kami",
+    "valuesSubtitle": "— dari Pasal 4 piagam kami",
+    "registrationTitle": "Registrasi",
+    "registrationItems": {
+      "law": "Dasar registrasi",
+      "lawValue": "Perkumpulan terdaftar di bawah Ordinansi Perkumpulan Hong Kong (Cap. 151)",
+      "address": "Alamat terdaftar",
+      "addressValue": "216M, Tak Tat Building, 214-216 Yee Kuk Street, Sham Shui Po, Kowloon, Hong Kong",
+      "founded": "Didirikan",
+      "foundedValue": "2026",
+      "nature": "Sifat",
+      "natureValue": "Organisasi masyarakat sipil nirlaba independen"
+    }
+  },
+  "ServicesPage": {
+    "eyebrow": "Layanan & Proyek",
+    "title": "Dukungan praktis untuk setiap pendatang baru",
+    "subtitle": "Dari adaptasi kehidupan hingga hak-hak pekerja, dari pelatihan keterampilan hingga pendidikan komunitas — HKMARISE mencakup beragam kebutuhan pendatang baru dan kelompok terpinggirkan.",
+    "resourceCta": "Unduh Panduan Pekerja",
+    "sections": {
+      "newcomer": {
+        "title": "Dukungan Pendatang Baru",
+        "desc": "Kami menyediakan konseling adaptasi kehidupan gratis untuk pendatang baru (termasuk pelajar dan imigran baru). Kami membantu Anda menavigasi layanan publik lokal, kesehatan, pendidikan, dan transportasi, serta merujuk Anda ke organisasi layanan sosial yang sesuai bila diperlukan. Melalui kegiatan komunitas dan jaringan sebaya, kami membantu Anda menetap dan berintegrasi ke dalam kehidupan Hong Kong."
+      },
+      "migrant": {
+        "title": "Layanan Pekerja Migran & Asing",
+        "desc": "'Panduan Perlindungan Diri untuk Pekerja yang Datang ke HK' andalan kami menggabungkan penelitian lapangan dan kasus nyata, menawarkan panduan lengkap dari pencarian kerja, kontrak, hingga kedatangan dan perlindungan hak-hak pekerja, dengan kontak bantuan hukum, peringatan jebakan rekrutmen, dan tips pengamanan bukti. Kami juga membangun jaringan kepercayaan dan dukungan dengan pekerja migran melalui komunitas online dan penjangkauan langsung."
+      },
+      "reading": {
+        "title": "Klub Baca Pelajar",
+        "desc": "Kami menjalankan klub baca, kelompok belajar, dan konten bergaya think-tank untuk pelajar. Topik berkisar dari komentar isu sosial hingga analisis industri kota dan penelitian kampus — membangun komunitas pengetahuan, pemikiran kritis, dan rasa tanggung jawab."
+      },
+      "training": {
+        "title": "Pelatihan Keterampilan",
+        "desc": "Kami menawarkan kursus Bahasa Kanton, Inggris, aplikasi AI dasar, operasi media, dan keterampilan dasar. Beberapa dikenakan biaya wajar untuk mendukung operasional, dengan keringanan tersedia bagi yang mengalami kesulitan keuangan. Tujuan kami adalah meningkatkan daya saing dan pengembangan diri bagi kelompok terpinggirkan."
+      },
+      "education": {
+        "title": "Edukasi & Kesadaran Komunitas",
+        "desc": "Melalui seminar, kuliah, dan program pendidikan publik, kami mempromosikan pemahaman tentang hak-hak pekerja, sumber daya sosial, dan kesejahteraan komunitas terpinggirkan, berkontribusi pada masyarakat yang lebih peduli dan harmonis."
+      },
+      "domestic": {
+        "title": "Dukungan PRT Asing",
+        "desc": "Kami menyediakan kelas bahasa (Kanton, Mandarin), pertemuan komunitas, kegiatan perayaan (misalnya sachet Perahu Naga, pangsit beras), dan dukungan hak untuk pekerja rumah tangga asal Indonesia, Filipina, dan lainnya — sehingga setiap pekerja rumah tangga yang berkontribusi pada Hong Kong merasa dihormati."
+      }
+    }
+  },
+  "Join": {
+    "eyebrow": "Bergabung",
+    "title": "Jadilah bagian dari perubahan",
+    "subtitle": "Di mana pun Anda berada, seberapa pun yang bisa Anda berikan, ada tempat untuk Anda di sini. Setiap layanan HKMARISE dimulai dari seseorang yang bersedia berjalan bersama — mungkin Anda.",
+    "volunteerTitle": "Jadi Relawan",
+    "volunteerLead": "Berikan waktu dan bakat Anda untuk berjalan bersama pendatang baru.",
+    "volunteerDesc": "Kami membutuhkan berbagai mitra: penerjemahan, desain, saran hukum, penulisan dan penyuntingan, kunjungan komunitas, perencanaan acara, pengembangan teknologi… bahkan beberapa jam seminggu menjadi dukungan nyata. Isi formulir dan kami akan segera menghubungi Anda.",
+    "memberTitle": "Jadi Anggota",
+    "memberLead": "Berbagi nilai kami dan ingin tetap terlibat jangka panjang? Bergabunglah.",
+    "memberDesc": "Siapa pun berusia 18+, bertempat tinggal secara sah di Hong Kong, dan mendukung misi kami dapat mengajukan permohonan menjadi anggota dan berpartisipasi dalam Rapat Umum. Biaya bersifat simbolis, dengan keringanan tersedia bagi yang mengalami kesulitan keuangan — kami peduli pada niat Anda, bukan jumlahnya.",
+    "memberFeeNote": "Biaya tahunan simbolis · Keringanan tersedia untuk kesulitan",
+    "partnerTitle": "Kemitraan Organisasi",
+    "partnerLead": "Perusahaan, sekolah, dan organisasi nirlaba dipersilakan berjalan bersama kami.",
+    "partnerDesc": "Baik itu menyelenggarakan acara bersama, rujukan sumber daya, dukungan tempat, atau advokasi bersama, kami ingin menjajaki kemitraan. Bersama, kami melangkah lebih jauh.",
+    "formNote": "Formulir dihosting di Feishu / Tencent Survey; kami akan membalas dalam beberapa hari kerja.",
+    "formPlaceholder": "Formulir segera hadir — untuk saat ini, silakan hubungi melalui halaman Kontak."
+  },
+  "Contact": {
+    "eyebrow": "Kontak",
+    "title": "Hubungi kami",
+    "subtitle": "Pertanyaan, permintaan bantuan, kemitraan, atau umpan balik — kami senang mendengar dari Anda.",
+    "infoTitle": "Info Kontak",
+    "addressLabel": "Alamat terdaftar",
+    "emailLabel": "Email",
+    "socialLabel": "Media sosial",
+    "formTitle": "Pertanyaan online",
+    "formNote": "Kirim pertanyaan Anda melalui formulir di bawah ini dan kami akan membalas secepatnya.",
+    "formPlaceholder": "Formulir segera hadir — untuk saat ini, silakan email contact@hkmarise.org."
+  },
+  "Footer": {
+    "tagline": "Melayani pendatang baru, mendorong inklusi.",
+    "navTitle": "Tautan cepat",
+    "contactTitle": "Kontak",
+    "socialTitle": "Ikuti kami",
+    "legalTitle": "Registrasi",
+    "compliance": "Perkumpulan ini secara ketat mematuhi Hukum Dasar SAR Hong Kong, Hukum RRT tentang Pengamanan Keamanan Nasional di SAR Hong Kong, dan semua hukum yang berlaku di SAR Hong Kong.",
+    "copyright": "© {year} Asosiasi Migran Hong Kong untuk Inklusi yang Adil dan Kesetaraan Sosial (HKMARISE). Hak cipta dilindungi."
+  },
+  "NotFound": {
+    "title": "Halaman tidak ditemukan",
+    "desc": "Halaman yang Anda cari tidak ada atau telah dipindahkan.",
+    "backHome": "Kembali ke beranda"
+  },
+  "LanguageSwitcher": {
+    "label": "Bahasa",
+    "aria": "Ganti bahasa"
+  }
+}
